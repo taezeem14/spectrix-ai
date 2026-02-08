@@ -1,0 +1,7 @@
+{
+  "name": "Spectrix Ai",
+  "description": "A powerful AI chat interface with text, image, and video generation capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
